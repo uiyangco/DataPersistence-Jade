@@ -1,0 +1,21 @@
+# Build output
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# JSON data files generated at runtime
+DataPersistence/x64/
+users.json
